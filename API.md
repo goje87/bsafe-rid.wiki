@@ -1,4 +1,19 @@
-Following endpoints are the ones that are supported.
+As of now the base URL for all the endpoints would be http://bsafe.goje87.com:3000. And the responses would be of below format.
+
+```
+In case of success:
+-------------------------------
+{
+  success: true,
+  data: <responseData>
+}
+
+
+In case of error:
+-------------------------------
+{
+}
+```
 
 ## POST /rideInfo
 Created a new document in rideInfo indicating the status and few other details of a ride. It creates a ride with default status as `inprogress`.
