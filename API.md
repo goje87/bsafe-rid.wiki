@@ -20,5 +20,5 @@ As of now the base URL for all the endpoints would be http://bsafe.goje87.com:30
 ```
 
 ## Endpoints
-[[rideInfo|API rideInfo]]
-[[sensorData|API sensorData]]
+* [[rideInfo|API rideInfo]]
+* [[sensorData|API sensorData]]
