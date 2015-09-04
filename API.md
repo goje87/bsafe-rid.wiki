@@ -12,13 +12,18 @@ In case of success:
 In case of error:
 -------------------------------
 {
+  success: false,
+  error: {
+    message: <errorMessageStr>,
+    code: <errorCode>
+  }
 }
 ```
 
 ## POST /rideInfo
-Created a new document in rideInfo indicating the status and few other details of a ride. It creates a ride with default status as `inprogress`.
+Creates a new document in rideInfo indicating the status and few other details of a ride. It creates a ride with default status as `inprogress`.
 
-### Request
+### Query Params
 
 * `rideId`: CAP generated ID for ride (required).
 * `startedAt`: Time when the ride was started (required).
@@ -32,6 +37,46 @@ Created a new document in rideInfo indicating the status and few other details o
     rideId: <rideId>,
     status: inprogress|completed,
     startedAt: <timestamp>
+  }
+}
+```
+
+## PUT /rideInfo/:rideId
+Updates the ride info document of the given `rideId`.
+
+### Query Params
+
+* `status`: Status of the ride (enum: `inprogress`|`completed`).
+* `endedAt`: Timestamp at which the ride ended.
+* `startedAt`: Timestamp at which the ride started.
+
+### Response
+
+```
+{
+  success: true,
+  data: {
+    rideId: <rideId>,
+    status: inprogress|completed,
+    startedAt: <timestamp>,
+    endedAt: <timestamp>
+  }
+}
+```
+
+## GET /rideInfo/:rideId
+Gets the ride info document of the given `rideId`.
+
+### Response
+
+```
+{
+  success: true,
+  data: {
+    rideId: <rideId>,
+    status: inprogress|completed,
+    startedAt: <timestamp>,
+    endedAt: <timestamp>
   }
 }
 ```
