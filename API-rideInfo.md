@@ -7,6 +7,7 @@ Creates a new document in rideInfo indicating the status and few other details o
 
 * `rideId`: CAP generated ID for ride (required).
 * `startedAt`: Time when the ride was started (required).
+* `userId`: userId of user posting the data (required).
 
 ### Response
 
